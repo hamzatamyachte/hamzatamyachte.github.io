@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Shield background -->
+  <path d="M256 32 L432 96 L432 224 Q432 352 256 480 Q80 352 80 224 L80 96 Z" fill="#FA6E10"/>
+
+  <!-- Shield border/highlight -->
+  <path d="M256 32 L432 96 L432 224 Q432 352 256 480 Q80 352 80 224 L80 96 Z" fill="none" stroke="#DC5304" stroke-width="16"/>
+
+  <!-- Inner shield detail -->
+  <path d="M256 80 L384 128 L384 224 Q384 320 256 416 Q128 320 128 224 L128 128 Z" fill="#FA9147"/>
+
+  <!-- Letter G -->
+  <text x="256" y="320" font-family="Arial, sans-serif" font-size="224" font-weight="bold" fill="white" text-anchor="middle">G</text>
+</svg>

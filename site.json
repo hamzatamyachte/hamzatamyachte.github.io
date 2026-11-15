@@ -2,26 +2,184 @@
   "title": "Hamza Tamyachte",
   "profile": {
     "name": "Hamza Tamyachte",
-    "role": "Software Developer, E-learning (Moodle)",
+    "role": "Software Developer · Certified Moodle Developer",
     "location": "The Hague, Netherlands",
     "avatar": "avatar.png",
     "about": [
-      "I build and maintain e-learning platforms on Moodle: plugins, course formats, integrations, reporting and the servers they run on.",
-      "In my spare time I make small web apps and games for the iPhone. They are all listed on this page, free to use and they work offline."
+      "I build e-learning software: Moodle plugins, the SaaS products around them and the servers they run on. I take a feature from the first question to production: scoping and estimate, technical design, code, tests, review, deployment and support.",
+      "Most of my work is for organisations that train large groups of people, such as hospitals, publishers and public transport, on Moodle 4.0 to 5.x and Moodle Workplace."
     ],
     "skills": [
-      "PHP",
-      "Moodle",
-      "Moodle Workplace",
-      "JavaScript",
-      "SQL",
-      "Docker",
-      "Bash"
+      {
+        "group": "Languages and frameworks",
+        "items": [
+          "PHP",
+          "Laravel",
+          "JavaScript",
+          "Node.js",
+          "SQL",
+          "Bash"
+        ]
+      },
+      {
+        "group": "Moodle",
+        "items": [
+          "Plugin API",
+          "Moodle Workplace",
+          "Web services",
+          "Mustache templates",
+          "AMD modules",
+          "Hooks"
+        ]
+      },
+      {
+        "group": "Data",
+        "items": [
+          "MySQL",
+          "MariaDB",
+          "PostgreSQL"
+        ]
+      },
+      {
+        "group": "Infrastructure",
+        "items": [
+          "Linux",
+          "Docker",
+          "Apache",
+          "SSL and DNS",
+          "Git"
+        ]
+      },
+      {
+        "group": "Testing and CI",
+        "items": [
+          "PHPUnit",
+          "Playwright",
+          "GitHub Actions",
+          "GitLab CI"
+        ]
+      }
     ],
     "links": [
       {
         "label": "GitHub",
         "url": "https://github.com/hamzatamyachte"
+      }
+    ],
+    "can": {
+      "title": "What I do",
+      "items": [
+        {
+          "icon": "code",
+          "name": "Moodle plugin development",
+          "description": "Activities, blocks, filters, course formats, enrolment, availability, authentication, admin tools and local plugins, built to Moodle coding standards."
+        },
+        {
+          "icon": "layers",
+          "name": "SaaS products",
+          "description": "Laravel applications next to Moodle: dashboards, licensing, trial and mail flows, pricing pages and the marketing site."
+        },
+        {
+          "icon": "link",
+          "name": "Integrations and APIs",
+          "description": "Web services, single sign-on (SAML2, JWT, LTI), payment, mailing and HR systems connected to the learning platform."
+        },
+        {
+          "icon": "chart",
+          "name": "Reporting and data",
+          "description": "Completion, certificates and overdue training per department. Queries that stay fast on large sites, with privacy by design."
+        },
+        {
+          "icon": "shield",
+          "name": "Security",
+          "description": "Vulnerability tracking against known CVEs, code security reviews and hardening of Moodle sites."
+        },
+        {
+          "icon": "refresh",
+          "name": "Upgrades and maintenance",
+          "description": "Moving sites and plugin sets across major Moodle versions, including Bootstrap 5 and the new hook system."
+        },
+        {
+          "icon": "check",
+          "name": "Testing and CI",
+          "description": "PHPUnit, browser tests with Playwright and pipelines on GitHub Actions and GitLab CI that test every plugin on each push."
+        },
+        {
+          "icon": "server",
+          "name": "Servers and deployment",
+          "description": "Linux web servers, Docker stacks, databases, SSL, staging and production releases."
+        },
+        {
+          "icon": "spark",
+          "name": "AI in the workflow",
+          "description": "AI features inside products and automation around the work: code review, invoicing from tracked tasks, daily briefings."
+        },
+        {
+          "icon": "doc",
+          "name": "Design and client contact",
+          "description": "Functional and technical designs, estimates and clear delivery notes, in English and Dutch."
+        }
+      ]
+    },
+    "certifications": {
+      "title": "Certifications",
+      "items": [
+        {
+          "icon": "award",
+          "name": "Certified Moodle developer",
+          "description": "Two Moodle developer certificates."
+        },
+        {
+          "icon": "code",
+          "name": "PHP certification",
+          "description": "Certified in PHP development."
+        },
+        {
+          "icon": "window",
+          "name": "Microsoft certification",
+          "description": "Microsoft certified."
+        }
+      ]
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "items": [
+      {
+        "name": "GuardLMS",
+        "icon": "guardlms.svg",
+        "url": "https://guardlms.com",
+        "kind": "Security monitoring for Moodle",
+        "description": "Watches a Moodle site for security problems. A plugin reports the Moodle version, installed plugins and server setup every day; the platform matches them against known vulnerabilities and sends alerts.",
+        "points": [
+          "Moodle plugin that reports the site inventory",
+          "Vulnerability matching and alert mails",
+          "Plugin advisory registry"
+        ],
+        "tags": [
+          "Laravel",
+          "PHP",
+          "Moodle",
+          "Docker"
+        ]
+      },
+      {
+        "name": "Report LMS",
+        "icon": "reportlms.svg",
+        "url": "https://reportlms.com",
+        "kind": "Training dashboards for Moodle",
+        "description": "Clear dashboards for completion, overdue training, attempts, time spent and certificates per department. Learner names never leave the Moodle site.",
+        "points": [
+          "Laravel application and Moodle plugin",
+          "Organisation structure with a manager per unit",
+          "Licensing, free trial and mail flows, marketing site"
+        ],
+        "tags": [
+          "Laravel",
+          "PHP",
+          "Moodle",
+          "Moodle Workplace"
+        ]
       }
     ]
   },
@@ -121,6 +279,13 @@
       }
     ]
   },
+  "builds": {
+    "path": "builds",
+    "title": "Games and apps",
+    "intro": "Small web apps and games I make for the iPhone in my spare time. Free to use, and they work offline.",
+    "link": "See games and apps",
+    "teaser": "In my spare time I make small web apps and games for the iPhone."
+  },
   "tip": "Tip: on iPhone, open an app in Safari, tap Share, then \"Add to Home Screen\" to run it full screen and offline.",
   "sections": [
     {
@@ -167,7 +332,7 @@
           "repo": "hamzatamyachte/iphone-boodschappen",
           "path": "iphone-boodschappen",
           "name": "Boodschappen",
-          "description": "Shopping list: everyday items by category and shop, tick off what is in the cart.",
+          "description": "Shopping list: your own items by category and shop, tick off what is in the cart.",
           "icon": "icons/icon-180.png"
         }
       ]
