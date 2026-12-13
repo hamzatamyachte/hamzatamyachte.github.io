@@ -334,6 +334,14 @@
           "name": "Boodschappen",
           "description": "Shopping list: your own items by category and shop, tick off what is in the cart.",
           "icon": "icons/icon-180.png"
+        },
+        {
+          "repo": "hamzatamyachte/cbr-trainer",
+          "path": "cbr-trainer",
+          "dir": "site",
+          "name": "Theory B",
+          "description": "Car theory exam trainer (CBR category B): exam simulation and practice per topic, every answer backed by the law.",
+          "icon": "icons/icon-180.png"
         }
       ]
     }

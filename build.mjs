@@ -3,6 +3,7 @@
 // Files in site/ other than index.html (the template) are copied to the site root.
 // Item with `repo` + `path`: cloned into src/<path> by the workflow (SOURCES_TOKEN for private repos),
 // minified here and served at /<path>/. Its repo sends a `source-updated` dispatch on push.
+// Item with `dir`: only that folder of the repo is served (for repos that build into a subfolder, such as site/).
 // Item with `url`: plain link card.
 // Item with `unlisted: true`: still built and served at /<path>/, but left off the games and apps page.
 // Local build: npm ci, git clone <repo> src/<path>, npm run build (output in dist/).
@@ -57,7 +58,7 @@ function escapeHtml(s) {
 }
 
 async function buildItem(item) {
-  const srcDir = join(SRC, item.path);
+  const srcDir = join(SRC, item.path, item.dir || '');
   for (const file of await walk(srcDir)) {
     const rel = file.slice(srcDir.length + 1);
     if (rel === 'README.md' || rel === 'package.json' || rel.startsWith('node_modules') || rel.startsWith('test/')) continue;
