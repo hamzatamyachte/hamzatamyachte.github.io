@@ -284,7 +284,8 @@
     "title": "Games and apps",
     "intro": "Small web apps and games I make for the iPhone in my spare time. Free to use, and they work offline.",
     "link": "See games and apps",
-    "teaser": "In my spare time I make small web apps and games for the iPhone."
+    "teaser": "In my spare time I make small web apps and games for the iPhone.",
+    "unlisted": true
   },
   "tip": "Tip: on iPhone, open an app in Safari, tap Share, then \"Add to Home Screen\" to run it full screen and offline.",
   "sections": [

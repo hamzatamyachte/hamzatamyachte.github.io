@@ -4,6 +4,7 @@
 // Item with `repo` + `path`: cloned into src/<path> by the workflow (SOURCES_TOKEN for private repos),
 // minified here and served at /<path>/. Its repo sends a `source-updated` dispatch on push.
 // Item with `dir`: only that folder of the repo is served (for repos that build into a subfolder, such as site/).
+// builds.unlisted: the games and apps page is still built, but not linked from the main page and kept out of search engines.
 // Item with `url`: plain link card.
 // Item with `unlisted: true`: still built and served at /<path>/, but left off the games and apps page.
 // Local build: npm ci, git clone <repo> src/<path>, npm run build (output in dist/).
@@ -170,7 +171,7 @@ function detailsHtml(site) {
   ${canHtml(profile.certifications, 'certifications')}
   ${skills ? `<section id="skills"><h2>Skills</h2><div class="skills">${skills}</div></section>` : ''}
   ${contributionsHtml(site.contributions)}
-  ${b ? `<section><p class="more"><span>${escapeHtml(b.teaser)}</span><a href="${escapeHtml(b.path)}/">${escapeHtml(b.link)} →</a></p></section>` : ''}
+  ${b && !b.unlisted ? `<section><p class="more"><span>${escapeHtml(b.teaser)}</span><a href="${escapeHtml(b.path)}/">${escapeHtml(b.link)} →</a></p></section>` : ''}
 </main>`;
 }
 
@@ -222,7 +223,7 @@ async function buildIndex(site) {
   if (site.builds) {
     await mkdir(join(DIST, site.builds.path), { recursive: true });
     await writeFile(join(DIST, site.builds.path, 'index.html'),
-      await page(`${site.builds.title} · ${site.title}`, site.builds.intro || '', avatar && `../${avatar}`, ' builds', buildsHtml(site)));
+      (await page(`${site.builds.title} · ${site.title}`, site.builds.intro || '', avatar && `../${avatar}`, ' builds', buildsHtml(site))).replace('<head>', site.builds.unlisted ? '<head><meta name="robots" content="noindex">' : '<head>'));
   }
 }
 
